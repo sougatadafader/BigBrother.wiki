@@ -3,7 +3,7 @@
 
 *  Install Mysql community edition from [here](https://dev.mysql.com/downloads/mysql/)
   
-   (Please feel free to request me for the credentials of the database.)
+   (Please feel free to request me for the credentials of the database. sougatadafader(at)gmail(dot)com )
 
 *  Install STS or Eclipse for running the server
 
